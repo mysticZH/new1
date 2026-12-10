@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+monitor:
+  # 允许浏览文件目录树的根路径白名单，逗号分隔；留空表示不限制
+  allowed-roots: ""
+  # 目录树单次最多返回的节点数（防止过大目录拖垮接口）
+  max-tree-nodes: 5000
+
+spring:
+  application:
+    name: server-monitor
+  jackson:
+    default-property-inclusion: non_null
